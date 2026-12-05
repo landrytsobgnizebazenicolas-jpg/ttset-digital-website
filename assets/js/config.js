@@ -65,7 +65,7 @@ window.SITE_CONFIG = {
      REPLACE 'YOUR_FORM_ID' with your Formspree form ID.
      Example: 'https://formspree.io/f/xyzabcde'
      A Formspree form ID is NOT a secret — it is safe in frontend code. */
-  formspreeEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
+  formspreeEndpoint: 'https://formspree.io/f/mkjbnwke',
 
   /* ---------- Tracking debug panel ----------
      true  = show a small panel listing every dataLayer event (for demos).
